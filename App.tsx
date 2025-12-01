@@ -5,6 +5,7 @@ import Interpolate from './src/components/Interpolate';
 import DragAndDrop from './src/components/DragAndDrop';
 import InstaLike from './src/components/InstaLike';
 import Search from './src/components/Search';
+import FloatingMenu from './src/components/FloatingMenu';
 
 const App = () => {
   return (
@@ -13,7 +14,8 @@ const App = () => {
         {/* <Interpolate /> */}
         {/* <DragAndDrop /> */}
         {/* <InstaLike /> */}
-        <Search />
+        {/* <Search /> */}
+        <FloatingMenu />
       </View>
     </GestureHandlerRootView>
   );
